@@ -570,4 +570,66 @@ link h3{
         display: block;
     }
 }
+@media (max-width: 500px) {
+    
+    
+    .header-content h1 {
+        font-size: 50px; 
+    }
 
+    h2 {
+        font-size: 35px; 
+        line-height: 45px;
+    }
+    
+    .productos-group {
+        grid-template-columns: 1fr; 
+        gap: 20px;
+    }
+    
+    .productos-group div {
+        width: 90%; 
+        max-width: none; 
+        margin: 0 auto;
+    }
+
+    .categorias-group {
+        grid-template-columns: 1fr;
+    }
+    
+    .categorias-group div {
+        width: 90%; 
+        height: 150px; 
+    }
+
+    
+    .genera1-1 {
+        padding: 40px 20px; 
+    }
+    
+    p {
+        font-size: 16px; 
+        margin: 15px 0 30px 0;
+    }
+    
+    
+    .blog-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .blog-1 img, .blog-2 img {
+        width: 80%; 
+        max-width: 250px;
+        margin: 0 auto 15px;
+        display: block;
+    }
+    
+    .footer-content {
+        align-items: center; 
+    }
+    
+    .link {
+        margin-bottom: 25px; 
+    }
+}
